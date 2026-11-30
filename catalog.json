@@ -231,6 +231,19 @@
         "level milestone",
         "VIP unlock"
       ]
+    },
+    {
+      "id": "obby-volt-thumbnails",
+      "name": "OBBY VOLT Thumbnail Pack",
+      "category": "obby",
+      "from": 125,
+      "assets": [
+        "3 verified ForgeGUI 16:9 thumbnails",
+        "mobile-safe VOLT RUN title",
+        "neon obstacle towers",
+        "glowing gap jump",
+        "finish portal composition"
+      ]
     }
   ]
 }
