@@ -289,6 +289,23 @@
         "readable progress bar",
         "lime cyan purple contrast"
       ]
+    },
+    {
+      "id": "tidal-trade-audio",
+      "name": "TIDAL TRADE Marketplace Audio",
+      "category": "audio",
+      "from": 150,
+      "assets": [
+        "8 verified ForgeGUI trading sounds",
+        "trade request",
+        "offer added",
+        "offer removed",
+        "trade accepted",
+        "trade cancelled",
+        "rare item reveal",
+        "market listing sold",
+        "wishlist alert"
+      ]
     }
   ]
 }
