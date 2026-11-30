@@ -138,6 +138,23 @@
         "inventory",
         "verified ForgeGUI thumbnail"
       ]
+    },
+    {
+      "id": "nightshift-audio",
+      "name": "Nightshift Escape Horror Audio",
+      "category": "audio",
+      "from": 100,
+      "assets": [
+        "objective discovered",
+        "battery low warning",
+        "door unlock",
+        "item pickup",
+        "radio static",
+        "safe-room success",
+        "danger alert",
+        "extraction complete",
+        "8 verified ForgeGUI sound effects"
+      ]
     }
   ]
 }
