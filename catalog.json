@@ -244,6 +244,23 @@
         "glowing gap jump",
         "finish portal composition"
       ]
+    },
+    {
+      "id": "rally-beacon-audio",
+      "name": "RALLY BEACON Live Event Audio",
+      "category": "audio",
+      "from": 150,
+      "assets": [
+        "8 verified ForgeGUI live-event sounds",
+        "event announcement",
+        "countdown tick",
+        "limited UGC drop",
+        "purchase confirmed",
+        "quest streak",
+        "party invite",
+        "leaderboard rank up",
+        "event finale"
+      ]
     }
   ]
 }
