@@ -122,6 +122,21 @@
         "reward reveal",
         "level up"
       ]
+    },
+    {
+      "id": "starfall-season",
+      "name": "Starfall Season Live-Ops UI",
+      "category": "live-ops",
+      "from": 150,
+      "assets": [
+        "event countdown",
+        "battle-pass reward track",
+        "premium pass toggle",
+        "reward cards",
+        "settings",
+        "inventory",
+        "verified ForgeGUI thumbnail"
+      ]
     }
   ]
 }
