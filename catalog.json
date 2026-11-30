@@ -261,6 +261,20 @@
         "leaderboard rank up",
         "event finale"
       ]
+    },
+    {
+      "id": "battleground-prime-thumbnails",
+      "name": "BATTLEGROUND PRIME Thumbnail Pack",
+      "category": "battlegrounds",
+      "from": 150,
+      "assets": [
+        "3 verified ForgeGUI 16:9 thumbnails",
+        "mobile-safe PRIME CLASH title",
+        "two original generic fighters",
+        "violet cyan orange ability effects",
+        "readable health bars",
+        "arena standoff compositions"
+      ]
     }
   ]
 }
