@@ -202,6 +202,18 @@
         "rank badge direction",
         "round scoring direction"
       ]
+    },
+    {
+      "id": "signal-run-thumbnails",
+      "name": "Signal Run Extraction Thumbnail Pack",
+      "category": "thumbnails",
+      "from": 95,
+      "assets": [
+        "2 verified ForgeGUI thumbnail variants",
+        "mobile-safe title treatments",
+        "extraction beacon composition",
+        "storm-lit industrial key art direction"
+      ]
     }
   ]
 }
