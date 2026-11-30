@@ -75,8 +75,10 @@
       "category": "racing",
       "from": 125,
       "assets": [
-        "race HUD",
-        "garage cards"
+        "verified ForgeGUI racing UI frame",
+        "race HUD direction",
+        "garage card direction",
+        "vehicle stat direction"
       ]
     },
     {
