@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jjdelite06.github.io/neonforge-studio/sitemap.xml
