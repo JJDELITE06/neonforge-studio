@@ -187,6 +187,19 @@
         "objective marker direction",
         "inventory icon direction"
       ]
+    },
+    {
+      "id": "impact-ability-combat",
+      "name": "Impact Ability Combat UI",
+      "category": "battlegrounds",
+      "from": 175,
+      "assets": [
+        "verified ForgeGUI combat panel",
+        "health and energy HUD direction",
+        "ability cooldown direction",
+        "rank badge direction",
+        "round scoring direction"
+      ]
     }
   ]
 }
