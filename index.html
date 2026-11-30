@@ -57,6 +57,10 @@
     <section class="asset-proof wrap"><div class="asset-proof-card"><img src="assets/impact-ability/combat-panel.png" alt="Impact Ability battlegrounds combat panel preview" /><div><span class="kicker">AVAILABLE NOW · BATTLEGROUNDS</span><h2>Impact Ability / Combat Panel</h2><p>Verified ForgeGUI export with rank badge, health and energy bars, three cooldown-ring ability slots, and clear timing states for mobile combat UI.</p><b>Verified asset · add-on from $90</b></div></div></section>
   </main>
   <footer class="footer wrap"><span>© 2026 NEONFORGE / STUDIO</span><span>ROBLOX UI · MADE FOR THE NEXT HIT</span></footer>
+<script>
+  const previewFallbacks={'currency-hud.png':'currency-hud-preview.jpg','inventory-panel.png':'inventory-panel-preview.jpg','shop-panel.png':'shop-panel-preview.jpg','objectives-panel.png':'objectives-panel-preview.jpg','combat-panel.png':'combat-panel-preview.jpg'};
+  document.querySelectorAll('img').forEach(img=>{const key=img.src.split('/').pop();const fallback=previewFallbacks[key];if(fallback)img.src=img.src.replace(key,fallback)});
+</script>
 <!-- NeonForge asset catalog sync: simulator, horror, battlegrounds -->
 </body>
 </html>
