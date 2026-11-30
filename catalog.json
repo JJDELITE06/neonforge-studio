@@ -275,6 +275,20 @@
         "readable health bars",
         "arena standoff compositions"
       ]
+    },
+    {
+      "id": "brainbloom-thumbnails",
+      "name": "BRAINBLOOM Simulator Thumbnail Pack",
+      "category": "simulator",
+      "from": 150,
+      "assets": [
+        "3 verified ForgeGUI 16:9 thumbnails",
+        "mobile-safe BRAIN BLOOM title",
+        "generic player discovering glowing brain garden resource",
+        "colorful upgrade effects",
+        "readable progress bar",
+        "lime cyan purple contrast"
+      ]
     }
   ]
 }
