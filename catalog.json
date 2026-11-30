@@ -171,6 +171,22 @@
         "VIP badge",
         "7 verified ForgeGUI GUI assets"
       ]
+    },
+    {
+      "id": "extraction-ops-ui",
+      "name": "Extraction Ops Survival UI",
+      "category": "survival",
+      "from": 175,
+      "assets": [
+        "verified ForgeGUI survival UI frame",
+        "mission board direction",
+        "squad status direction",
+        "extraction timer direction",
+        "loot rarity direction",
+        "revive prompt direction",
+        "objective marker direction",
+        "inventory icon direction"
+      ]
     }
   ]
 }
