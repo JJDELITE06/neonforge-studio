@@ -155,6 +155,22 @@
         "extraction complete",
         "8 verified ForgeGUI sound effects"
       ]
+    },
+    {
+      "id": "skyline-monetization",
+      "name": "Skyline Empire Monetization UI",
+      "category": "tycoon",
+      "from": 175,
+      "assets": [
+        "premium shop panel",
+        "gamepass offer card",
+        "limited-time sale banner",
+        "currency counter",
+        "rebirth button",
+        "purchase confirmation modal",
+        "VIP badge",
+        "7 verified ForgeGUI GUI assets"
+      ]
     }
   ]
 }
