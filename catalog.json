@@ -106,6 +106,21 @@
         "settings",
         "onboarding"
       ]
+    },
+    {
+      "id": "arcade-audio",
+      "name": "Futuristic Arcade UI Sound Pack",
+      "category": "audio",
+      "from": 75,
+      "assets": [
+        "button click",
+        "menu open/close",
+        "pickup",
+        "purchase success",
+        "error",
+        "reward reveal",
+        "level up"
+      ]
     }
   ]
 }
