@@ -1,0 +1,111 @@
+{
+  "updated": "2026-11-30",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "neon-harvest",
+      "name": "Neon Harvest UI Kit",
+      "category": "simulator",
+      "from": 150,
+      "assets": [
+        "HUD",
+        "inventory",
+        "shop",
+        "rewards",
+        "icons"
+      ]
+    },
+    {
+      "id": "skyline-empire",
+      "name": "Skyline Empire Monetization UI",
+      "category": "tycoon",
+      "from": 175,
+      "assets": [
+        "daily rewards",
+        "quest HUD",
+        "gamepass cards"
+      ]
+    },
+    {
+      "id": "last-light",
+      "name": "Last Light Co-op Survival",
+      "category": "survival",
+      "from": 150,
+      "assets": [
+        "survival HUD",
+        "inventory strip",
+        "field icons"
+      ]
+    },
+    {
+      "id": "pulse-parkour",
+      "name": "Pulse Parkour Checkpoint UI",
+      "category": "obby",
+      "from": 100,
+      "assets": [
+        "checkpoint HUD",
+        "stage cards"
+      ]
+    },
+    {
+      "id": "citylife",
+      "name": "CityLife Avatar Shop UI",
+      "category": "roleplay",
+      "from": 125,
+      "assets": [
+        "avatar shop",
+        "profile HUD"
+      ]
+    },
+    {
+      "id": "mythic-realms",
+      "name": "Mythic Realms Quest + Inventory",
+      "category": "rpg",
+      "from": 175,
+      "assets": [
+        "quest board",
+        "inventory grid"
+      ]
+    },
+    {
+      "id": "velocity-circuit",
+      "name": "Velocity Circuit Race UI",
+      "category": "racing",
+      "from": 125,
+      "assets": [
+        "race HUD",
+        "garage cards"
+      ]
+    },
+    {
+      "id": "collective-chaos",
+      "name": "Collective Chaos Event + Trade",
+      "category": "social",
+      "from": 125,
+      "assets": [
+        "event HUD",
+        "trade panel"
+      ]
+    },
+    {
+      "id": "promo-forge",
+      "name": "Promo Forge Thumbnail + Icon",
+      "category": "promo",
+      "from": 50,
+      "assets": [
+        "thumbnail",
+        "game icon"
+      ]
+    },
+    {
+      "id": "universal-core",
+      "name": "Core Settings + Onboarding",
+      "category": "universal",
+      "from": 75,
+      "assets": [
+        "settings",
+        "onboarding"
+      ]
+    }
+  ]
+}
