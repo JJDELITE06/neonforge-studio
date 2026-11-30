@@ -214,6 +214,23 @@
         "extraction beacon composition",
         "storm-lit industrial key art direction"
       ]
+    },
+    {
+      "id": "mirror-market-audio",
+      "name": "Mirror Market Reward Audio",
+      "category": "audio",
+      "from": 150,
+      "assets": [
+        "8 verified ForgeGUI sound effects",
+        "daily reward claimed",
+        "limited sale alert",
+        "currency burst",
+        "rebirth complete",
+        "quest complete",
+        "rare drop reveal",
+        "level milestone",
+        "VIP unlock"
+      ]
     }
   ]
 }
